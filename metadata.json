@@ -1,0 +1,5 @@
+{
+  "name": "ChamathGPT",
+  "description": "A professional, X-style AI chat interface emulating Chamath Palihapitiya, powered by Gemini 3 and grounded in personal historical archives.",
+  "requestFramePermissions": []
+}
